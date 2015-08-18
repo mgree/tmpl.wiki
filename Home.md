@@ -12,9 +12,17 @@ Discuss Infrastructure again.  Transferring copies of the ACM data.
 
 Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
 
+Some other interesting topics we could discuss in future meetings:
+
+- Researcher models
+- including citation graph information in citation graph
+- change underlying models from LDA.  Doesn't assume years are the same. Not as robust as LDA-C
+- doing it for networking research or another domain
+- a general scraper API for acquiring data/getting info in to a database
+
 ## Sessions analysis
 
-Do something with the
+Do something with the session data that Michael collected.
 
 ## Server migration
 
