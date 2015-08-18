@@ -2,6 +2,8 @@ Welcome to the tmpl wiki!
 
 # TODO
 
+Fix up `out` directory
+
 Parse ACM data
 
 Look at LDA 50   /Users/dpw/Dropbox/research/michael/r/snapl/topic_names/fulltext_lda50_topics.txt
