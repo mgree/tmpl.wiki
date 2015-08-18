@@ -1,22 +1,17 @@
 # TODO
 
-Fix up `out` directory
-Error handling in `run_lda.sh`
+- Code
+-- Error handling in `run_lda.sh`
+-- Parse ACM data
+-- Parameterize data sources
+- Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
 
-Parse ACM data
-Parameterize data sources
-
-ACM Classifier inference
-
-Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
-
-Some other interesting topics we could discuss in future meetings:
-
-- Researcher models
-- including citation graph information in citation graph
-- change underlying models from LDA.  Doesn't assume years are the same. Not as robust as LDA-C
-- doing it for networking research or another domain
-- a general scraper API for acquiring data/getting info in to a database
+- Projects/extensions
+-- ACM Classifier inference
+-- Researcher models
+-- including citation graph information in citation graph
+-- doing it for networking research or another domain (use other data sources!)
+-- a general scraper API for acquiring data/getting info in to a database
 
 ## Sessions analysis
 
