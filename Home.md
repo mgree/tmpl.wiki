@@ -25,10 +25,8 @@ something more permanent at Princeton.
 ### Dave
 
 Request project and webspace at Princeton.
+- https://csguide.cs.princeton.edu/cs_request_forms_project
+- https://csguide.cs.princeton.edu/cs_request_forms_webspace
 
-https://csguide.cs.princeton.edu/cs_request_forms_project
-https://csguide.cs.princeton.edu/cs_request_forms_webspace
-
-### Michael and Kathleen
-
-Request Princeton accounts https://csguide.cs.princeton.edu/accounts/new.
+Request Princeton accounts
+- https://csguide.cs.princeton.edu/accounts/new
