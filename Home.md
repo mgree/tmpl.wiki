@@ -1,7 +1,7 @@
 # TODO
 
 - Code
--- Error handling in `run_lda.sh`
+-- Error handling in `run_lda.sh`. More parameters in `run_lda.sh` (e.g., select different data sets).
 -- Parse ACM data
 -- Parameterize data sources
 - Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
