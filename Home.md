@@ -1,17 +1,17 @@
 # TODO
 
 - Code
--- Error handling in `run_lda.sh`. More parameters in `run_lda.sh` (e.g., select different data sets).
--- Parse ACM data
--- Parameterize data sources
+  - Error handling in `run_lda.sh`. More parameters in `run_lda.sh` (e.g., select different data sets).
+  - Parse ACM data
+  - Parameterize data sources
 - Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
 
 - Projects/extensions
--- ACM Classifier inference
--- Researcher models
--- including citation graph information in citation graph
--- doing it for networking research or another domain (use other data sources!)
--- a general scraper API for acquiring data/getting info in to a database
+  - ACM Classifier inference
+  - Researcher models
+  - including citation graph information in citation graph
+  - doing it for networking research or another domain (use other data sources!)
+  - a general scraper API for acquiring data/getting info in to a database
 
 ## Sessions analysis
 
