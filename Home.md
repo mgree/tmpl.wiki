@@ -2,8 +2,11 @@
 
 - Code
   - Error handling in `run_lda.sh`. More parameters in `run_lda.sh` (e.g., select different data sets).
-  - Parse ACM data
   - Parameterize data sources
+    - current directory layout
+    - ACM data
+    - http://adsabs.harvard.edu/
+    - SIGCOMM
 - Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
 
 - Projects/extensions
