@@ -30,7 +30,7 @@
 - TOPIC:  REPLACE THE ACM CLASSIFICATION SYSTEM.  
   - Generate a topic model for all of the ACM with names. Justify your decisions.
 
-- TOPIC:  RELATED WORK SEARCH
+- TOPIC:  REPLACE THE ACM SEARCH AND/OR RELATED WORK SEARCH
   - Combine topic models and citation and co-author data to improve related work search
 
 - NOTES:
