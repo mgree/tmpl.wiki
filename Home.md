@@ -6,7 +6,7 @@
   - Allow users to name topics
   - Generate a [Noam-style visualization](http://www.noamross.net/blog/2014/8/22/topicmodeling.html) for each data set
   - Explore additional methods for visualization
-  - Allow users with logins to save their analyses for other users to view
+  - Allow us to generate logins for trusted users.  Allow trusted users with logins to name and save their analyses for other users to view.
   
 
 - TOPIC: NUMBER GENERATION 
