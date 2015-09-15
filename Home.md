@@ -7,7 +7,14 @@
     - ACM data
     - http://adsabs.harvard.edu/
     - SIGCOMM
-- Check out [ITM](http://www.cs.umd.edu/~ynhu/). Also CTM, and other fancy models.
+- Check out [ITM](http://www.cs.umd.edu/~ynhu/). 
+  - User interface for introducing new topics/killing old topics
+
+- Check out [DTM](https://github.com/Blei-Lab/dtm) Dynamic Topic Models.
+  - Explore topics being born, topics dying, evolving topic levels.
+  - DIM: Document Influence Model.  Tracks which papers are influential
+
+- Check out [CTM](http://www.cs.princeton.edu/~blei/ctm-c/) Correlated topic models.
 
 - Projects/extensions
   - ACM Classifier inference
