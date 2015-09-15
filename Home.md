@@ -1,3 +1,40 @@
+# PROJECT(S) DESCRIPTION
+
+- GUI
+  - Accesses ACM DL data
+  - Operates over any subset of conferences or journals selected by the user
+  - Allow users to name topics
+  - Generate a [Noam-style visualization](http://www.noamross.net/blog/2014/8/22/topicmodeling.html) for each data set
+  - Explore additional methods for visualization
+  - Allow users with logins to save their analyses for other users to view
+  
+
+- TOPIC: NUMBER GENERATION 
+  - Generate names for topics automatically (in GUI, allow user override)
+
+- TOPIC: SEMI-AUTOMATED TOPIC CONSTRUCTION 
+  - Allow users to generate topics using a GUI (split, merge, see [ITM](http://www.cs.umd.edu/~ynhu/) )
+
+- TOPIC:  CHOOSING THE RIGHT NUMBER OF TOPICS
+  - See [Noam-style AIC fitting](http://www.noamross.net/blog/2014/8/22/topicmodeling.html)
+  - For a casual user, can we generate a heuristic for the right number of topics?  Generate rules of thumb?  Use number of conferences?  Number of papers?  Different priors for different areas?  eg: Networks vs PL?  Will this work?
+
+- TOPIC: ALLOW USERS TO SELECT MORE ADVANCED MODELS
+  - Dynamic topic models
+  - How do we visualize the results?
+  - Can we compare the results to non-dynamic models?  How do we analyze the impact?
+  - track the influence of papers forward to other papers
+
+- TOPIC:  REPLACE THE ACM CLASSIFICATION SYSTEM.  
+  - Generate a topic model for all of the ACM with names. Justify your decisions.
+
+- TOPIC:  RELATED WORK SEARCH
+  - Combine topic models and citation and co-author data to improve related work search
+
+- NOTES:
+  - Have students sign form declaring they will not release ACM DL data and will take appropriate measures to protect its privacy
+  - How will we get and pay for the cycles?
+
 # TODO
 
 - Code
