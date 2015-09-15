@@ -1,6 +1,6 @@
 # PROJECT(S) DESCRIPTION
 
-- GUI
+- CENTRAL PROJECT: GUI
   - Accesses ACM DL data
   - Operates over any subset of conferences or journals selected by the user
   - Allow users to name topics
@@ -9,34 +9,34 @@
   - Allow us to generate logins for trusted users.  Allow trusted users with logins to name and save their analyses for other users to view.
   
 
-- TOPIC: NUMBER GENERATION 
+- PROJECT: TOPIC NAME GENERATION 
   - Generate names for topics automatically (in GUI, allow user override)
 
-- TOPIC: SEMI-AUTOMATED TOPIC CONSTRUCTION 
+- PROJECT: SEMI-AUTOMATED TOPIC CONSTRUCTION 
   - Allow users to generate topics using a GUI (split, merge, see [ITM](http://www.cs.umd.edu/~ynhu/) )
 
-- TOPIC:  CHOOSING THE RIGHT NUMBER OF TOPICS
+- PROJECT:  CHOOSING THE RIGHT NUMBER OF TOPICS
   - See [Noam-style AIC fitting](http://www.noamross.net/blog/2014/8/22/topicmodeling.html)
   - For a casual user, can we generate a heuristic for the right number of topics?  Generate rules of thumb?  Use number of conferences?  Number of papers?  Different priors for different areas?  eg: Networks vs PL?  Will this work?
 
-- TOPIC: ALLOW USERS TO SELECT MORE ADVANCED MODELS
+- PROJECT: ALLOW USERS TO SELECT MORE ADVANCED MODELS
   - Dynamic topic models
   - How do we visualize the results?
   - Can we compare the results to non-dynamic models?  How do we analyze the impact?
   - track the influence of papers forward to other papers
 
-- TOPIC:  COMBINE CORRELATED TOPIC MODELS AND DYNAMIC TOPIC MODELS
+- PROJECT:  COMBINE CORRELATED TOPIC MODELS AND DYNAMIC TOPIC MODELS
 
-- TOPIC:  REPLACE THE ACM CLASSIFICATION SYSTEM.  
+- PROJECT:  REPLACE THE ACM CLASSIFICATION SYSTEM.  
   - Generate a topic model for all of the ACM with names. Justify your decisions.
 
-- TOPIC:  REPLACE THE ACM SEARCH AND/OR RELATED WORK SEARCH
+- PROJECT:  REPLACE THE ACM SEARCH AND/OR RELATED WORK SEARCH
   - Combine topic models and citation and co-author data to improve related work search
 
-- TOPIC:  SUBMIT A PAPER OR COLLECTION OF PAPERS
+- PROJECT:  SUBMIT A PAPER OR COLLECTION OF PAPERS
   - Return a person
 
-- TOPIC:  SUBMIT A SET OF PAPERS, ONE PER PERSON;  DETERMINE the OVERLAP WITH A CONFERENCE
+- PROJECT:  SUBMIT A SET OF PAPERS, ONE PER PERSON;  DETERMINE the OVERLAP WITH A CONFERENCE
   - Useful for seeing if your PC covers the topics of your conference
 
 - NOTES:
