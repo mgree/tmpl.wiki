@@ -25,6 +25,8 @@
   - Can we compare the results to non-dynamic models?  How do we analyze the impact?
   - track the influence of papers forward to other papers
 
+- TOPIC:  COMBINE CORRELATED TOPIC MODELS AND DYNAMIC TOPIC MODELS
+
 - TOPIC:  REPLACE THE ACM CLASSIFICATION SYSTEM.  
   - Generate a topic model for all of the ACM with names. Justify your decisions.
 
