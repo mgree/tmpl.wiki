@@ -33,6 +33,12 @@
 - TOPIC:  REPLACE THE ACM SEARCH AND/OR RELATED WORK SEARCH
   - Combine topic models and citation and co-author data to improve related work search
 
+- TOPIC:  SUBMIT A PAPER OR COLLECTION OF PAPERS
+  - Return a person
+
+- TOPIC:  SUBMIT A SET OF PAPERS, ONE PER PERSON;  DETERMINE the OVERLAP WITH A CONFERENCE
+  - Useful for seeing if your PC covers the topics of your conference
+
 - NOTES:
   - Have students sign form declaring they will not release ACM DL data and will take appropriate measures to protect its privacy
   - How will we get and pay for the cycles?
