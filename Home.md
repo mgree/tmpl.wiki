@@ -1,13 +1,13 @@
 # PROJECT(S) DESCRIPTION
 
-- CENTRAL PROJECT: GUI
+- CENTRAL PROJECT: GUI AND INFRASTRUCTURE
   - Accesses ACM DL data
   - Operates over any subset of conferences or journals selected by the user
   - Allow users to name topics
   - Generate a [Noam-style visualization](http://www.noamross.net/blog/2014/8/22/topicmodeling.html) for each data set
   - Explore additional methods for visualization
   - Allow us to generate logins for trusted users.  Allow trusted users with logins to name and save their analyses for other users to view.
-  
+  - Limits vocabulary
 
 - PROJECT: TOPIC NAME GENERATION 
   - Generate names for topics automatically (in GUI, allow user override)
