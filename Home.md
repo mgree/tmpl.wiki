@@ -7,6 +7,9 @@
     - ACM data
     - http://adsabs.harvard.edu/
     - SIGCOMM
+
+- [LDAvis](https://github.com/cpsievert/LDAvis) integration
+
 - Check out [ITM](http://www.cs.umd.edu/~ynhu/). 
   - User interface for introducing new topics/killing old topics
 
