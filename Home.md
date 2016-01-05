@@ -6,6 +6,7 @@
   - Allow users to name topics
     - 4 or 5 datasets
     - propose names; vote on them (up, down, offensive)
+    - comment pages (DISQUS?) on topic listings, temporal graphs
   - Generate a [Noam-style visualization](http://www.noamross.net/blog/2014/8/22/topicmodeling.html) for each data set
   - Explore additional methods for visualization
   - Allow us to generate logins for trusted users.  Allow trusted users with logins to name and save their analyses for other users to view.
