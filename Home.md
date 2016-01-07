@@ -5,7 +5,7 @@
   - Operates over any subset of conferences or journals selected by the user
   - Allow users to name topics
     - 4 or 5 datasets
-    - propose names; vote on them (up, down, offensive)
+    - propose names; vote on them (up, down, offensive) [Hive?](http://nytlabs.com/blog/2014/12/09/hive-open-source-crowdsourcing-framework/)
     - comment pages (DISQUS?) on topic listings, temporal graphs
   - Generate a [Noam-style visualization](http://www.noamross.net/blog/2014/8/22/topicmodeling.html) for each data set
   - Explore additional methods for visualization
