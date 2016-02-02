@@ -77,17 +77,3 @@
 ## Sessions analysis
 
 Do something with the session data that Michael collected.
-
-## Server migration
-
-We need to migrate the server away from Michael's hosting and to
-something more permanent at Princeton.
-
-### Dave
-
-Request project and webspace at Princeton.
-- https://csguide.cs.princeton.edu/cs_request_forms_project
-- https://csguide.cs.princeton.edu/cs_request_forms_webspace
-
-Request Princeton accounts
-- https://csguide.cs.princeton.edu/accounts/new
